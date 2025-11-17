@@ -1,2 +1,2 @@
-* https://www.mazduino.com/
-* https://wiki.mazduino.com/
+* Website - https://www.mazduino.com/
+* Wiki - https://wiki.mazduino.com/
