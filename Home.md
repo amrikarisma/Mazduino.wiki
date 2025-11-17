@@ -19,8 +19,12 @@ The Mazduino Compact is designed for **4-cylinder engines with full sequential i
 - **v2.2** - High-side MOSFET for 12V switching control
 
 #### Downloads:
-- [Schematic (PDF)](https://github.com/amrikarisma/Mazduino/releases)
-- [BOM (Bill of Materials)](https://github.com/amrikarisma/Mazduino/releases)
+- **v2.2 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/schematic.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/pcb.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/gerber/)
+- **v2.1**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.1/Schematics.pdf)
+- **v2.0**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.0/Schematics.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.0/BOM.pdf)
+- **v1.2**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.2/schematic.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.2/BOM_v1.2.pdf)
+- **v1.1**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.1/schematic.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.1/pcb.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.1/BOM_COMPACT.pdf)
+- **v1.0**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.0/schematic.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.0/pcb_draw.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.0/BOM_COMPACT.pdf)
 
 ### Mazduino Mini 6Ch
 
@@ -43,8 +47,9 @@ The Mazduino Mini 6Ch is specifically designed for **6-cylinder engines with ful
 - **v1.4** - TPS/PPS support, dual TLE9201SG motor drivers, removed DRV8825 support
 
 #### Downloads:
-- [Schematic (PDF)](https://github.com/amrikarisma/Mazduino/releases)
-- [BOM (Bill of Materials)](https://github.com/amrikarisma/Mazduino/releases)
+- **v1.4 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/pcb.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/BOM.pdf)
+- **v1.3**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3/pcb.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3/BOM.pdf)
+- **v1.2**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/pcb.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/gerber/)
 
 ### Mazduino Display
 
@@ -55,8 +60,8 @@ The Mazduino Display is a **dedicated dashboard ECU display module** that shows 
 - **v1.1** - Improved design and compatibility
 
 #### Downloads:
-- [Schematic (PDF)](https://github.com/amrikarisma/Mazduino/releases)
-- [BOM (Bill of Materials)](https://github.com/amrikarisma/Mazduino/releases)
+- **v1.1 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Display/v1.1/Schematics.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Display/v1.1/BOM.pdf)
+- **v1.0**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Display/v1.0/Schematics.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Display/v1.0/BOM.pdf)
 
 ## Getting Started
 
