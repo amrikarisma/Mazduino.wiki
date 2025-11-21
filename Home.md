@@ -19,12 +19,14 @@ The Mazduino Compact is designed for **4-cylinder engines with full sequential i
 - **v2.2** - High-side MOSFET for 12V switching control
 
 #### Downloads:
-- **v2.2 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/schematic.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/pcb.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/gerber/)
+- **v2.2 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/schematic.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/compact-2-2-ibom.html)
 - **v2.1**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.1/Schematics.pdf)
-- **v2.0**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.0/Schematics.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.0/BOM.pdf)
+- **v2.0**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.0/Schematics.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/compact-2-0-ibom.html)
+- **v1.3**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.3/schematic.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/compact-1-3-ibom.html)
 - **v1.2**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.2/schematic.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.2/BOM_v1.2.pdf)
 - **v1.1**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.1/schematic.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.1/pcb.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.1/BOM_COMPACT.pdf)
 - **v1.0**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.0/schematic.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.0/pcb_draw.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.0/BOM_COMPACT.pdf)
+*Other versions Interactive BOM will be available soon*
 
 ### Mazduino Mini 6Ch
 
@@ -47,9 +49,10 @@ The Mazduino Mini 6Ch is specifically designed for **6-cylinder engines with ful
 - **v1.4** - TPS/PPS support, dual TLE9201SG motor drivers, removed DRV8825 support
 
 #### Downloads:
-- **v1.4 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/pcb.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/BOM.pdf)
+- **v1.4 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-4-ibom.html)
 - **v1.3**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3/pcb.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3/BOM.pdf)
-- **v1.2**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/pcb.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/gerber/)
+- **v1.2**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-2-ibom.html)
+*Other versions Interactive BOM will be available soon*
 
 ### Mazduino Display
 
