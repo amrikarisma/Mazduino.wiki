@@ -54,6 +54,24 @@ The Mazduino Mini 6Ch is specifically designed for **6-cylinder engines with ful
 - **v1.2**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-2-ibom.html)
 *Other versions Interactive BOM will be available soon*
 
+### Mazduino Lite Edition
+
+The Mazduino Lite Edition is a compact ECU designed for **4-cylinder engines with full sequential injection and wasted spark ignition**. This lightweight version provides essential engine control features in a smaller form factor.
+
+#### Features:
+- STM32F407 processor
+- 2 Channel Ignition - Wasted Spark (Smart Coil/Coil On Plug/IGBT)
+- 4 Channel Injector outputs - Full Sequential Injection
+- Compact board size: 72mm x 74.7mm
+- 33-pin Yamaha automotive connector
+- VR Conditioner support, CAN bus, SD card
+
+#### Available Versions:
+- **v0.1** - Initial release
+
+#### Downloads:
+- **v0.1 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Lite/v0.1/Schematics.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/lite-0-1-ibom.html)
+
 ### Mazduino Display
 
 The Mazduino Display is a **dedicated dashboard ECU display module** that shows real-time vehicle data retrieved from the main ECU. It provides comprehensive monitoring and data visualization for your engine management system.
