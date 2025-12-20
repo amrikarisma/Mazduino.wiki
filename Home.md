@@ -56,21 +56,28 @@ The Mazduino Mini 6Ch is specifically designed for **6-cylinder engines with ful
 
 ### Mazduino Lite Edition
 
-The Mazduino Lite Edition is a compact ECU designed for **4-cylinder engines with full sequential injection and wasted spark ignition**. This lightweight version provides essential engine control features in a smaller form factor.
+The Mazduino Lite Edition is a compact ECU designed for **4-cylinder engines with full sequential injection and wasted spark ignition** or **1-2 cylinder motorcycles with individual ignition control**. This lightweight version provides essential engine control features in a smaller form factor.
 
 #### Features:
 - STM32F407 processor
-- 2 Channel Ignition - Wasted Spark (Smart Coil/Coil On Plug/IGBT)
+- 2 Channel Ignition - Wasted Spark (Smart Coil/Coil On Plug/IGBT for Dumb Coil)
 - 4 Channel Injector outputs - Full Sequential Injection
 - Compact board size: 72mm x 74.7mm
 - 33-pin Yamaha automotive connector
 - VR Conditioner support, CAN bus, SD card
+- Internal Baro Pressure Sensor (v0.2+)
 
 #### Available Versions:
-- **v0.1** - Initial release
+- **v0.1** - Initial release ⚠️ **Contains IGBT design issue for dumb coils**
+- **v0.2** - **Critical IGBT Fix** - Resolved footprint error, added baro sensor
 
 #### Downloads:
-- **v0.1 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Lite/v0.1/Schematics.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/lite-0-1-ibom.html)
+- **v0.2 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Lite/v0.2/Schematics.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/lite-0-1-ibom.html)
+- **v0.1**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Lite/v0.1/Schematics.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/lite-0-1-ibom.html)
+
+#### Important Notes:
+- **v0.1**: Contains IGBT footprint design error that prevents use with dumb coils. ✅ **Still works perfectly** with Coil on Plug (CoP) or Smart Coil configurations.
+- **v0.2**: **Critical fix** - Updated IGBT footprint from Dpak 252 to d2pak 262 for proper IGBT functionality with dumb coils.
 
 ### Mazduino Display
 
@@ -79,9 +86,11 @@ The Mazduino Display is a **dedicated dashboard ECU display module** that shows 
 #### Available Versions:
 - **v1.0** - Initial display module release
 - **v1.1** - Improved design and compatibility
+- **v1.2** - Latest revision with enhanced features
 
 #### Downloads:
-- **v1.1 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Display/v1.1/Schematics.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Display/v1.1/BOM.pdf)
+- **v1.2 (Latest)**: [Interactive BOM](https://www.mazduino.com/ibom/mazduino-display-1-2.html)
+- **v1.1**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Display/v1.1/Schematics.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Display/v1.1/BOM.pdf)
 - **v1.0**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Display/v1.0/Schematics.pdf) | [BOM](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Display/v1.0/BOM.pdf)
 
 ## Getting Started
