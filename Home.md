@@ -46,13 +46,16 @@ The Mazduino Mini 6Ch is specifically designed for **6-cylinder engines with ful
 - **v1.1** - Fixed USB D+/D-, added spare analog inputs, AC switch improvement
 - **v1.2** - Improved capacitor footprint, main relay output, DRV8825 schema fix
 - **v1.3** - Added ETB and Knock sensor support
+- **v1.3B** - MCU upgrade to STM32F427VGT6, additional analog input for TPS2/ETB, optimized hardware design
 - **v1.4** - TPS/PPS support, dual TLE9201SG motor drivers, removed DRV8825 support
 
 #### Downloads:
 - **v1.4 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-4-ibom.html)
+- **v1.3B**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3B/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3B/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-3B-ibom.html)
 - **v1.3**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-3-ibom.html)
 - **v1.2**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-2-ibom.html)
-*Other versions Interactive BOM will be available soon*
+
+** Other versions Interactive BOM will be available soon*
 
 ### Mazduino Lite Edition
 
