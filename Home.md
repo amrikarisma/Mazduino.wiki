@@ -17,9 +17,15 @@ The Mazduino Compact is designed for **4-cylinder engines with full sequential i
 - **v2.0** - 33-pin Yamaha automotive connector, larger 12V capacitor
 - **v2.1** - High-current MOSFET, knock sensor support, CAN bus, VBAT backup
 - **v2.2** - High-side MOSFET for 12V switching control
+- **v2.3** - MCU mapping fix and layout optimization
+- **v2.4** - Hall input optimization, knock and TPS pin mapping changes
+- **v2.5** - Hall/analog input optimization, high-side output pin mapping update
 
 #### Downloads:
-- **v2.2 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/schematic.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/compact-2-2-ibom.html)
+- **v2.5 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.5/Schematics.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/compact-2-5-ibom.html)
+- **v2.4**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.4/Schematics.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/compact-2-4-ibom.html)
+- **v2.3**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.3/Schematics.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/compact-2-3-ibom.html)
+- **v2.2**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/schematic.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.2/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/compact-2-2-ibom.html)
 - **v2.1**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.1/Schematics.pdf)
 - **v2.0**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v2.0/Schematics.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/compact-2-0-ibom.html)
 - **v1.3**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Compact/v1.3/schematic.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/compact-1-3-ibom.html)
