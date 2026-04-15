@@ -57,7 +57,7 @@ The Mazduino Mini 6Ch is specifically designed for **6-cylinder engines with ful
 
 #### Downloads:
 - **v1.4 (Latest)**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.4/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-4-ibom.html)
-- **v1.3B**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3B/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3B/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-3B-ibom.html)
+- **v1.3B**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3B/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3B/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-3b-ibom.html)
 - **v1.3**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.3/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-3-ibom.html)
 - **v1.2**: [Schematic](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/Schematics.pdf) | [PCB](https://github.com/amrikarisma/Mazduino/blob/main/Mazduino-Mini-6CH/v1.2/pcb.pdf) | [Interactive BOM](https://www.mazduino.com/ibom/mini6ch-1-2-ibom.html)
 
